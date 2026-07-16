@@ -4,7 +4,7 @@
 // - POST : { messages } → OpenAI Chat Completions 호출 후 텍스트만 반환
 const OPENAI_API_KEY = process.env.OPENAI_API_KEY || ''
 const OPENAI_BASE_URL = (process.env.OPENAI_BASE_URL || 'https://api.openai.com/v1').replace(/\/$/, '')
-const OPENAI_MODEL = process.env.OPENAI_MODEL || 'gpt-5-nano'
+const OPENAI_MODEL = process.env.OPENAI_MODEL || 'gpt-5-mini'
 
 export const handler = async (event) => {
   if (event.httpMethod === 'GET') {
